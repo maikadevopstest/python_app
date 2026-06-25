@@ -17,3 +17,6 @@ Una aplicación Flask simple para aprender CI/CD.
     python -m pytest
 
 **¡Hecho con ❤️ por un estudiante!**
+
+
+#nuevo commit
